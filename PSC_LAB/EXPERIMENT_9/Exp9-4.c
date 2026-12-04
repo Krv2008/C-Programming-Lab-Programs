@@ -1,3 +1,8 @@
+// MADE BY : ROHIT V KHATRI
+// ROLL NO. : IT119
+// DIVISION : F
+// BATCH : F2
+// COLLEGE : DHARAMSINH DESAI UNIVERSITY
 #include <stdio.h>
 
 struct Item {
