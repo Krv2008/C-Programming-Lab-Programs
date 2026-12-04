@@ -1,23 +1,19 @@
-# C Programming Lab Programs
+# C Lab: From Hello to Files
 
-This repository contains C programs completed for college practicals.
+A collection of C programs I wrote for my college practicals. It starts with a simple Hello World program and covers the topics we studied in the lab.
 
-## Programs
+## What’s inside
 
-- Basic C programs and escape sequences
-- Temperature and time conversions
-- If-else and switch statements
-- Loops, patterns, factorial and Fibonacci series
-- Arrays and matrices
-- Strings
+- Basic programs, conditions and loops
+- Patterns, factorial and Fibonacci series
+- Arrays, matrices and strings
 - Functions and recursion
-- Structures and unions
-- Pointers
+- Structures, unions and pointers
 - File handling
 
-## Compile and run
+## Run a program
 
-Compile a program with GCC:
+Compile a file with GCC:
 
 ```bash
 gcc filename.c -o program
