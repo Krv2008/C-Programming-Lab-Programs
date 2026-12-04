@@ -1,4 +1,8 @@
-#include <stdio.h>
+// MADE BY : ROHIT V KHATRI
+// ROLL NO. : IT119
+// DIVISION : F
+// BATCH : F2
+// COLLEGE : DHARAMSINH DESAI UNIVERSITY#include <stdio.h>
 
 int main() {
     char words[10][50], temp[50];
