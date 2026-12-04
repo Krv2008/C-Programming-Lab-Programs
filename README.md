@@ -1,19 +1,16 @@
-# C Lab: From Hello to Files
+# C Lab Notebook
 
-A collection of C programs I wrote for my college practicals. It starts with a simple Hello World program and covers the topics we studied in the lab.
+*Small programs from my college C practicals.*
 
-## What’s inside
+---
 
-- Basic programs, conditions and loops
-- Patterns, factorial and Fibonacci series
-- Arrays, matrices and strings
-- Functions and recursion
-- Structures, unions and pointers
-- File handling
+### Practical topics
 
-## Run a program
+`Basics` → `Conditions` → `Loops` → `Arrays` → `Strings`  
+`Functions` → `Recursion` → `Structures` → `Unions` → `Pointers` → `Files`
 
-Compile a file with GCC:
+### Running a program
 
 ```bash
-gcc filename.c -o program
+gcc program.c -o program
+./program
